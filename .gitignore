@@ -1,0 +1,14 @@
+/build/
+/build-*/
+/subprojects/libuv-v*/
+/subprojects/packagecache/
+/.venv/
+/subprojects/.wraplock
+/.cache/
+/.vscode/
+/.idea/
+/mise.local.toml
+/.mise.local.toml
+/.env
+/.env.*
+.DS_Store

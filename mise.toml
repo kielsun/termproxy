@@ -1,0 +1,13 @@
+[tools]
+meson = "1.12.1"
+ninja = "1.13.2"
+
+[tasks.setup]
+description = "Configure Meson with the system LLVM toolchain"
+run = "meson setup build --native-file toolchains/clang.ini"
+run_windows = "meson setup build --native-file toolchains/windows-clang-cl.ini"
+
+[tasks.build]
+description = "Build the standalone termproxy executable"
+depends = ["setup"]
+run = "meson compile -C build"
